@@ -5,7 +5,6 @@ import java.net.Socket;
 
 public class Main {
     public static void main(String[] args) throws Exception {
-        System.out.println("il server si è avviato");
 
         ServerSocket mioServerSocket = new ServerSocket(3000);
 

@@ -18,12 +18,11 @@ public class MioThread extends Thread {
     public void run() {
 
         try {
-            System.out.println("Qualcuno si è collegato");
             BufferedReader in = new BufferedReader(new InputStreamReader(s.getInputStream()));
             PrintWriter out;
             out = new PrintWriter(s.getOutputStream(), true);
-
-            out.println("Versione server: 1.0");
+            
+            out.println("WELCOME INDOVINA v1 RANGE a b");
 
             do {
 
